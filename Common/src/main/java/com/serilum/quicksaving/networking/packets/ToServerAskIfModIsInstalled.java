@@ -1,8 +1,8 @@
 package com.serilum.quicksaving.networking.packets;
 
-import com.natamus.collective.implementations.networking.api.Dispatcher;
-import com.natamus.collective.implementations.networking.data.PacketContext;
-import com.natamus.collective.implementations.networking.data.Side;
+import com.serilum.collective.implementations.networking.api.Dispatcher;
+import com.serilum.collective.implementations.networking.data.PacketContext;
+import com.serilum.collective.implementations.networking.data.Side;
 import com.serilum.quicksaving.util.Reference;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.Identifier;

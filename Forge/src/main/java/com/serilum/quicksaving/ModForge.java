@@ -1,7 +1,7 @@
 package com.serilum.quicksaving;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.quicksaving.forge.config.IntegrateForgeConfig;
 import com.serilum.quicksaving.forge.events.ForgeQuicksaveEvents;
 import com.serilum.quicksaving.util.Reference;

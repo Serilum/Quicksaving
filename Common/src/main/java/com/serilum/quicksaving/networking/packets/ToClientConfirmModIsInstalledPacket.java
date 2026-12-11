@@ -1,7 +1,7 @@
 package com.serilum.quicksaving.networking.packets;
 
-import com.natamus.collective.implementations.networking.data.PacketContext;
-import com.natamus.collective.implementations.networking.data.Side;
+import com.serilum.collective.implementations.networking.data.PacketContext;
+import com.serilum.collective.implementations.networking.data.Side;
 import com.serilum.quicksaving.data.Variables;
 import com.serilum.quicksaving.util.Reference;
 import net.minecraft.network.FriendlyByteBuf;

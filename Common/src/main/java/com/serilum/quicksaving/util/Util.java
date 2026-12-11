@@ -1,7 +1,7 @@
 package com.serilum.quicksaving.util;
 
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.implementations.networking.api.Dispatcher;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.implementations.networking.api.Dispatcher;
 import com.serilum.quicksaving.config.ConfigHandler;
 import com.serilum.quicksaving.data.Variables;
 import com.serilum.quicksaving.networking.packets.ToServerTeleportPlayerPacket;

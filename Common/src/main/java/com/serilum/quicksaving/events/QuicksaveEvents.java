@@ -1,7 +1,7 @@
 package com.serilum.quicksaving.events;
 
-import com.natamus.collective.implementations.networking.api.Dispatcher;
-import com.natamus.collective.implementations.networking.exceptions.RegistrationException;
+import com.serilum.collective.implementations.networking.api.Dispatcher;
+import com.serilum.collective.implementations.networking.exceptions.RegistrationException;
 import com.serilum.quicksaving.data.Variables;
 import com.serilum.quicksaving.networking.packets.ToServerAskIfModIsInstalled;
 import com.serilum.quicksaving.util.Util;

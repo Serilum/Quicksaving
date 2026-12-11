@@ -1,6 +1,6 @@
 package com.serilum.quicksaving;
 
-import com.natamus.collective.services.Services;
+import com.serilum.collective.services.Services;
 import com.serilum.quicksaving.config.ConfigHandler;
 import com.serilum.quicksaving.data.Constants;
 import com.serilum.quicksaving.networking.PacketRegistration;

@@ -1,9 +1,9 @@
 package com.serilum.quicksaving.networking.packets;
 
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.implementations.networking.data.PacketContext;
-import com.natamus.collective.implementations.networking.data.Side;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.implementations.networking.data.PacketContext;
+import com.serilum.collective.implementations.networking.data.Side;
+import com.serilum.collective.services.Services;
 import com.serilum.quicksaving.config.ConfigHandler;
 import com.serilum.quicksaving.util.Reference;
 import net.minecraft.ChatFormatting;

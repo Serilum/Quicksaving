@@ -1,6 +1,6 @@
 package com.serilum.quicksaving.networking;
 
-import com.natamus.collective.implementations.networking.api.Network;
+import com.serilum.collective.implementations.networking.api.Network;
 import com.serilum.quicksaving.networking.packets.ToClientConfirmModIsInstalledPacket;
 import com.serilum.quicksaving.networking.packets.ToServerAskIfModIsInstalled;
 import com.serilum.quicksaving.networking.packets.ToServerTeleportPlayerPacket;

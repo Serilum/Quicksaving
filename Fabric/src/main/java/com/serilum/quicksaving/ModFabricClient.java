@@ -1,6 +1,6 @@
 package com.serilum.quicksaving;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.quicksaving.data.Constants;
 import com.serilum.quicksaving.events.QuicksaveEvents;
 import com.serilum.quicksaving.util.Reference;
