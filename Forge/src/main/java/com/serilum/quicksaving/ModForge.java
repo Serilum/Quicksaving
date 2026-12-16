@@ -23,7 +23,10 @@ public class ModForge {
 		BusGroup busGroup = modLoadingContext.getModBusGroup();
 
 		FMLLoadCompleteEvent.getBus(busGroup).addListener(this::loadComplete);
-		ModCommon.registerHotkeys();
+
+		if (FMLEnvironment.dist.equals(Dist.CLIENT)) {
+			ModCommon.registerHotkeys();
+		}
 
 		setGlobalConstants();
 		ModCommon.init();
