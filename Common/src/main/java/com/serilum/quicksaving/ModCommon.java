@@ -28,6 +28,7 @@ public class ModCommon {
 	}
 
 	public static void registerHotkeys() {
+		@SuppressWarnings("deprecation")
 		KeyMapping.Category keyMappingsCategory = KeyMapping.Category.register(Identifier.fromNamespaceAndPath(Reference.MOD_ID, "quicksaving"));
 
 		Constants.quicksavingKey = Services.REGISTERKEYMAPPING.registerKeyMapping("collective.quicksaving.key.quicksaving", InputConstants.KEY_F6, keyMappingsCategory);
