@@ -22,7 +22,10 @@ public class ModNeoForge {
 		}
 
 		modEventBus.addListener(this::loadComplete);
-		ModCommon.registerHotkeys();
+
+		if (FMLEnvironment.dist.equals(Dist.CLIENT)) {
+			ModCommon.registerHotkeys();
+		}
 
 		setGlobalConstants();
 		ModCommon.init();
