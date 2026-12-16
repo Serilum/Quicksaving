@@ -1,6 +1,8 @@
 package com.serilum.quicksaving.events;
 
+import com.natamus.collective.functions.KeyMappingFunctions;
 import com.natamus.collective.implementations.networking.api.Dispatcher;
+import com.serilum.quicksaving.data.Constants;
 import com.serilum.quicksaving.data.Variables;
 import com.serilum.quicksaving.networking.packets.ToServerAskIfModIsInstalled;
 import com.serilum.quicksaving.util.Util;
@@ -27,6 +29,16 @@ public class QuicksaveEvents {
 		else if (mc.player == null) {
 			Variables.savedLocation = null;
 			Variables.askedServerIfIsInstalled = false;
+		}
+	}
+
+	public static void onHotkeyTick() {
+		if (KeyMappingFunctions.consumePress(Constants.quicksavingKey)) {
+			onQuicksavePress();
+		}
+
+		if (KeyMappingFunctions.consumePress(Constants.quickloadKey)) {
+			onQuickloadPress();
 		}
 	}
 

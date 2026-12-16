@@ -25,7 +25,10 @@ public class ModForge {
 		IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
 
 		modEventBus.addListener(this::loadComplete);
-		ModCommon.registerHotkeys();
+
+		if (FMLEnvironment.dist.equals(Dist.CLIENT)) {
+			ModCommon.registerHotkeys();
+		}
 
 		setGlobalConstants();
 		ModCommon.init();

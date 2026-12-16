@@ -1,7 +1,6 @@
 package com.serilum.quicksaving;
 
 import com.natamus.collective.check.ShouldLoadCheck;
-import com.serilum.quicksaving.data.Constants;
 import com.serilum.quicksaving.events.QuicksaveEvents;
 import com.serilum.quicksaving.util.Reference;
 import net.fabricmc.api.ClientModInitializer;
@@ -23,16 +22,8 @@ public class ModFabricClient implements ClientModInitializer {
 
 		ModCommon.registerHotkeys();
 
-		ClientTickEvents.END_CLIENT_TICK.register(client -> {
-			while (Constants.quicksavingKey.isDown()) {
-				QuicksaveEvents.onQuicksavePress();
-				Constants.quicksavingKey.setDown(false);
-			}
-
-			while (Constants.quickloadKey.isDown()) {
-				QuicksaveEvents.onQuickloadPress();
-				Constants.quickloadKey.setDown(false);
-			}
+		ClientTickEvents.END_CLIENT_TICK.register((Minecraft client) -> {
+			QuicksaveEvents.onHotkeyTick();
 		});  	
 	}
 }
